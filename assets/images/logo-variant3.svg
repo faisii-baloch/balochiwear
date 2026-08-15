@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Variant 3: Monogram BW with geometric mark -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 96" preserveAspectRatio="xMinYMid meet">
+  <defs>
+    <linearGradient id="gB" x1="0" x2="1">
+      <stop offset="0" stop-color="#7a1f2d"/>
+      <stop offset="1" stop-color="#c79c4b"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <g transform="translate(12,12)" fill="url(#gB)">
+      <path d="M6 6 L28 6 L44 72 L22 72 Z" />
+      <path d="M60 6 L84 6 L74 72 L50 72 Z" />
+    </g>
+    <text x="100" y="54" font-family="Poppins, sans-serif" font-size="20" fill="#2b1d1a">Balochi Wear</text>
+  </g>
+</svg>

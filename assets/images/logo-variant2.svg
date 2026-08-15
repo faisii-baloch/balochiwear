@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Variant 2: refined elegant wordmark -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" preserveAspectRatio="xMinYMid meet">
+  <g fill="none" fill-rule="evenodd">
+    <text x="12" y="44" font-family="Cormorant Garamond, serif" font-size="36" font-weight="700" fill="#4f111b">Balochi</text>
+    <text x="12" y="72" font-family="Poppins, sans-serif" font-size="14" fill="#7a1f2d">Wear</text>
+    <path d="M280 24 C305 16, 350 16, 375 24" stroke="#c79c4b" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.95" />
+    <circle cx="388" cy="24" r="5" fill="#c79c4b" opacity="0.98" />
+  </g>
+</svg>

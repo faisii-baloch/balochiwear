@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Refined emblem + wordmark logo (active) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" preserveAspectRatio="xMinYMid meet">
+  <defs>
+    <linearGradient id="gradA" x1="0" x2="1">
+      <stop offset="0" stop-color="#7a1f2d" />
+      <stop offset="1" stop-color="#c79c4b" />
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <!-- circular emblem with diamond -->
+    <circle cx="48" cy="48" r="38" fill="rgba(255,255,255,0.04)" stroke="url(#gradA)" stroke-width="2" />
+    <g transform="translate(24,20)">
+      <polygon points="24,0 44,28 24,56 4,28" fill="#fff" opacity="0.98" />
+      <polygon points="24,12 34,28 24,44 14,28" fill="url(#gradA)" />
+    </g>
+
+    <!-- wordmark: serif + sans pairing -->
+    <g transform="translate(96,26)">
+      <text x="0" y="24" font-family="Cormorant Garamond, serif" font-size="28" font-weight="700" fill="#ffffff">Balochi</text>
+      <text x="0" y="50" font-family="Poppins, sans-serif" font-size="14" fill="#f7e6d1">Wear</text>
+    </g>
+  </g>
+</svg>
